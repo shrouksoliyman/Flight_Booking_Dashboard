@@ -25,7 +25,12 @@ This Power BI project analyzes flight booking data to uncover trends in ticket s
 - Data Visualization
 
 ---
+🔍 Key Insights
 
+- Certain cities generated higher ticket revenue than others.
+- Travel class preferences had a clear impact on booking distribution.
+- Passenger demographics and payment methods revealed distinct customer trends.
+- 
 📊 Dashboard KPIs
 
 - Total Ticket Revenue
@@ -33,9 +38,8 @@ This Power BI project analyzes flight booking data to uncover trends in ticket s
 - Average Passenger Age
 - Average Flight Duration
 
----
-
+--
 ## 📷 Dashboard Preview
 
-![Healthcare Dashboard]
-(Dashboard_Screenshot.png)
+![Flight Dashboard](DashboardـScreenshot.png)
+
