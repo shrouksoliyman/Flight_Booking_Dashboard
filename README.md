@@ -41,5 +41,5 @@ This Power BI project analyzes flight booking data to uncover trends in ticket s
 --
 ## 📷 Dashboard Preview
 
-![Flight Dashboard](DashboardـScreenshot.png)
+![Flight Dashboard](Dashboard_Screenshot.png)
 
